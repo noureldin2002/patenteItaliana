@@ -24,7 +24,7 @@ body {
   margin: 0;
   font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, "Cairo", "Tajawal", sans-serif;
   color: var(--text);
-  background-color: rgba(216, 224, 222, 0.557)
+  background-color: rgba(56, 138, 213, 0.907)
 }
 
 .container {
@@ -109,24 +109,18 @@ body {
   overflow: clip;
   transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
 
-  box-shadow: 0 8px 25px rgb(33, 31, 27);
+  box-shadow: 0 8px 25px rgb(15, 86, 220);
   /* ombra blu */
   border-color: rgba(12, 12, 180, 0.826);
 
 }
 
-/*
-.card:hover {
-  transform: translateY(-4px); /* piccolo effetto sollevato 
-box-shadow: 0 8px 20px rgba(0, 0, 255, 0.4);
-/* ombra blu 
-border-color: blue;
-/* opzionale: bordo blu quando hover 
-}*/
+
+
 
 .card:where(:hover, :focus-within) {
   transform: translateY(-20px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
+  box-shadow: 0 10px 24px rgba(39, 20, 20, 0.722);
   border-color: var(--brand);
 }
 
@@ -251,11 +245,7 @@ li {
 
 }
 
-li {
-  list-style: none;
-  /* rimuove i pallini */
-  margin-bottom: 10px;
-}
+
 
 li {
   list-style: none;
@@ -264,28 +254,34 @@ li {
 
 }
 
-ul li a {
+li a {
 
   text-decoration: none;
   color: black;
   padding: 5px;
 
 
-
   justify-content: flex-end;
   /* testo + icona allineati a destra */
 }
 
+ul {
+  display: flex;
+  justify-content: center;
+  margin-top: -45px;
+  flex-wrap: nowrap;
+}
+
 ul li:hover a {
-  color: white;
-  background-color: #7964f0;
+  color: rgb(0, 0, 0);
+  background-color: rgba(56, 137, 213, 0.557);
   border-radius: 10px;
-  box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 10px 1px rgba(42, 79, 97, 0);
 
 }
 
 ul li a img {
-  margin-right: 10px;
+  margin-left: 10px;
 
 
 }

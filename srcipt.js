@@ -1,6 +1,6 @@
 // Dati capitoli (puoi ampliare liberamente)
 const capitoli = [
-    { img: "images/01.png", it: "Definizioni stradali", ar: "تعريفات الطريق" },
+    { img: "images/01.png", it: "Definizioni stradali", ar: "تعريفات الطريق", link: "pag2.html" },
     { img: "images/02.png", it: "Segnali di pericolo", ar: "إشارات الخطر" },
     { img: "images/03.png", it: "Segnali di divieto", ar: "إشارات الحظر" },
     { img: "images/04.png", it: "Segnali di obbligo", ar: "إشارات الالتزام" },
@@ -50,6 +50,17 @@ for (const c of capitoli) {
     body.append(h3it, h3ar);
     li.append(img, body);
     frag.append(li);
+    if (c.link) {
+        li.addEventListener('click', () => {
+
+            window.location.href = c.link;
+
+
+
+        })
+        li.style.cursor = 'pointer';
+    };
+
 }
 container.append(frag);
 
